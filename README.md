@@ -85,8 +85,8 @@
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Lucas28reis&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Lucas Reis GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas28reis&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=Lucas28reis&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Lucas Reis GitHub Stats" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Lucas28reis&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
